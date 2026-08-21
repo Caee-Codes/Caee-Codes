@@ -1,16 +1,16 @@
-## Hi there 👋
+# Hi, I'm Caeley 👋
 
-<!--
-**Caee-Codes/Caee-Codes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
+Currently taking CSC-134 and getting ready to learn C++!
 
-Here are some ideas to get you started:
+## My Foo (special interest) 🎯
+My Passion is Learning. I love to learn about everything whether it be languages, Codes, and specific to my major computers. I also love dancing and exercise and try to do that with my little free time.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- C++
+
+## Fun Fact
+I work full time overnight and Full time in school!
+
+## Find Me
+- 📫 Right here on GitHub!
